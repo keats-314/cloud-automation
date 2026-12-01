@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-11-30T06:18:34.734Z",
-  "today": "2026-11-30",
+  "generatedAt": "2026-12-01T14:25:23.622Z",
+  "today": "2026-12-01",
   "expectedTotal": 9,
-  "verifiedCount": 52,
+  "verifiedCount": 53,
   "unverifiedCount": 6,
   "monitorCount": 0,
   "coveredOfficial": 9,
@@ -74,12 +74,12 @@
       "total": 3
     },
     "浙江大学": {
-      "high": 11,
+      "high": 12,
       "medium": 0,
       "low": 0,
       "unverified": 0,
-      "human": 11,
-      "total": 11
+      "human": 12,
+      "total": 12
     }
   },
   "needsConfirm": [
